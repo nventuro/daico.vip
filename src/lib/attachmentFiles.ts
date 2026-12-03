@@ -18,7 +18,7 @@ import { tooLargeMessage } from '../utils/textUtils';
 import { addDays, todayIso } from '../utils/dateUtils';
 
 /** Largest file accepted as an attachment, in bytes. */
-export const ATTACHMENT_MAX_BYTES = 10 * 1024 * 1024;
+export const ATTACHMENT_MAX_BYTES = 20 * 1024 * 1024;
 
 /** The type of a PDF attachment; every other type accepted is a picture. */
 export const PDF_TYPE = 'application/pdf';

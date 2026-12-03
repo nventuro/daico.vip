@@ -26,7 +26,7 @@ export interface Env {
 }
 
 /** The largest file the app attaches. */
-const ATTACHMENT_MAX_BYTES = 10 * 1024 * 1024;
+const ATTACHMENT_MAX_BYTES = 20 * 1024 * 1024;
 /** What sealing a file adds to it: a format byte, the nonce and the tag. */
 const SEAL_OVERHEAD_BYTES = 29;
 /** The smallest and largest object taken: a sealed file is never shorter than
